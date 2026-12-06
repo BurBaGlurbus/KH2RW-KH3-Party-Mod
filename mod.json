@@ -1,0 +1,11 @@
+{
+  "name": "KH3 Party",
+  "author": "burba",
+  "version": "1.2",
+  "description": "Every party member of a world fights at once, as in Kingdom Hearts III: the world's guest (Mulan in the Land of Dragons, Beast in Beast's Castle, ...) joins beside Donald and Goofy instead of taking one of their places, with its own HP gauge, and the Party command benches a member instead of swapping. All of its rules are in the mod; the game gives only its general party calls.",
+  "code": "mod.wasm",
+  "api": "1.4",
+  "license": "Apache-2.0",
+  "source": "https://github.com/BurBaGlurbus/KH2RW-KH3-Party-Mod",
+  "permissions": ["party", "cache"]
+}

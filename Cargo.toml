@@ -1,0 +1,29 @@
+# KH3 Party: a code mod for Kingdom Hearts II Re:Written.
+#
+# It builds against the SDK in the rewrite's checkout, which sits beside this
+# folder (..\KH2FinalRewrite). Build and pack with .\pack.ps1.
+[package]
+name = "kh3-party"
+version = "1.2.0"
+edition = "2024"
+rust-version = "1.99"
+# Code mods must be open source (docs/modding/MOD-TERMS.md).
+license = "Apache-2.0"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+kh2mod = { path = "../KH2FinalRewrite/modding/sdk" }
+
+# Its own workspace: not a member of the rewrite's.
+[workspace]
+
+# Small, fast modules: a mod is loaded by the game at every start.
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "debuginfo"
